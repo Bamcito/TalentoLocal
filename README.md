@@ -4,7 +4,6 @@ Aplicación social educativa para compartir apuntes, tutoriales, proyectos y rec
 
 > **Estado:** MVP funcional y verificado de extremo a extremo en emulador Android contra el backend real y PostgreSQL.
 >
-> **¿Solo quieres ejecutarlo?** Sigue `GUIA-RAPIDA.md` (Docker o JDK + PostgreSQL en pocos pasos).
 
 ---
 
@@ -82,12 +81,7 @@ TalentoLocal/
 ├── android/
 │   └── app/src/main/kotlin/com/talentolocal/app/
 │       ├── core/            # Red, sesión, navegación, tema, componentes
-│       └── features/        # auth, feed, search, detail, editor, profile, saved, settings
-├── docs/
-│   ├── tecnica/             # Documentación formal: arquitectura, backend, Android, datos, API, seguridad, operación y pruebas
-│   ├── modelo-datos.md      # Diagrama ER y modelo relacional
-│   ├── guia-tecnica.md      # Qué hace cada archivo y qué rompe si se cambia
-│   └── codigo/              # Explicación línea por línea (backend 00-07, Android 08-09)
+│       └── features/        # auth, feed, search, detail, editor, profile, saved, setting
 ├── scripts/                 # Utilidades PowerShell (Windows)
 ├── docker-compose.yml
 ├── .env.example
@@ -317,24 +311,6 @@ Los errores usan un formato uniforme:
 }
 ```
 
-### 6.1 Documentación técnica formal
-
-La carpeta [`docs/tecnica/`](docs/tecnica/README.md) contiene la documentación de arquitectura y diseño
-alineada con IEEE 1016, arc42 y C4:
-
-| Documento | Contenido |
-| --- | --- |
-| [`docs/tecnica/01-vision-y-alcance.md`](docs/tecnica/01-vision-y-alcance.md) | Visión, alcance, actores, casos de uso y requisitos |
-| [`docs/tecnica/02-arquitectura.md`](docs/tecnica/02-arquitectura.md) | Vistas C4, flujos, decisiones y riesgos |
-| [`docs/tecnica/03-backend.md`](docs/tecnica/03-backend.md) | Capas, servicios, reglas, DTO y persistencia |
-| [`docs/tecnica/04-frontend-android.md`](docs/tecnica/04-frontend-android.md) | Arranque, navegación, estado, red y pantallas |
-| [`docs/tecnica/05-base-de-datos.md`](docs/tecnica/05-base-de-datos.md) | Modelo relacional, diccionario de datos e índices |
-| [`docs/tecnica/06-interfaces.md`](docs/tecnica/06-interfaces.md) | Contratos HTTP y ejemplos |
-| [`docs/tecnica/07-seguridad.md`](docs/tecnica/07-seguridad.md) | Autenticación, autorización y riesgos |
-| [`docs/tecnica/08-operacion-despliegue.md`](docs/tecnica/08-operacion-despliegue.md) | Entornos, configuración, respaldo y diagnóstico |
-| [`docs/tecnica/09-pruebas-y-calidad.md`](docs/tecnica/09-pruebas-y-calidad.md) | Pruebas, cobertura y deuda técnica |
-| [`docs/tecnica/10-trazabilidad.md`](docs/tecnica/10-trazabilidad.md) | Requisitos → código → API → datos → pruebas |
-
 ---
 
 ## 7. Modelo de datos
@@ -418,11 +394,6 @@ erDiagram
     }
 ```
 
-Descripción detallada de tablas, restricciones e índices: [`docs/modelo-datos.md`](docs/modelo-datos.md).
-Explicación archivo por archivo (y qué se rompe si se modifica o se borra): [`docs/guia-tecnica.md`](docs/guia-tecnica.md).
-
-Explicación **línea por línea**, con el porqué de cada bloque y qué pasa si se modifica o se borra:
-[`docs/codigo/00-como-leer.md`](docs/codigo/00-como-leer.md) (índice de la colección).
 
 Decisiones relevantes:
 

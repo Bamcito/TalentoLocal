@@ -1,0 +1,45 @@
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+
+# PostgreSQL local del proyecto
+.local/
+*.log
+
+# Backend / Gradle
+backend/.gradle/
+backend/.kotlin/
+backend/build/
+backend/out/
+# Configuración local de Gradle (ruta del JDK de cada equipo). Ver gradle.properties.example
+backend/gradle.properties
+local.properties
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/gradle/gradle-daemon-jvm.properties
+android/captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Pruebas y temporales
+*.hprof
+test-results/

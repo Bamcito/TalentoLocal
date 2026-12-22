@@ -1,0 +1,22 @@
+# Configuración local de Gradle para el backend.
+#
+# Copie este archivo como "gradle.properties" en esta misma carpeta (backend/)
+# solo si necesita forzar un JDK concreto. No es obligatorio: el proyecto
+# funciona con cualquier JDK 17 o superior (17, 21, 23, 25, ...).
+#
+# Ejemplos (quite el "#" de la línea que corresponda y ajuste la ruta):
+#
+# Windows
+# org.gradle.java.home=C:/Program Files/Java/jdk-21
+#
+# macOS
+# org.gradle.java.home=/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home
+#
+# Linux
+# org.gradle.java.home=/usr/lib/jvm/java-21-openjdk-amd64
+#
+# Alternativa sin crear este archivo: en el IDE abra
+#   Settings → Build, Execution, Deployment → Build Tools → Gradle → Gradle JVM
+# y seleccione un JDK 17 o superior.
+#
+# Este archivo NO se versiona porque la ruta del JDK cambia en cada equipo.
